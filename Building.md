@@ -9,3 +9,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. `mkdir -p /Users/Shared/xbmc-depends/tarballs`.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ii. `cp <downloadedtarball> /Users/Shared/xbmc-depends/tarballs`.
 5. Follow the directions listed [here](https://github.com/xbmc/xbmc/blob/master/docs/README.osx.md).
+
+* If you've already installed a newer version of Xcode or the command line tools you'll need to either replace Xcode.app in your /Applications folder or use xcode-switch to change your developer working directory.
