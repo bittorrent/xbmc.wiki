@@ -17,4 +17,4 @@
 ## Branding Notes
 * `<buildroot>/version.txt` Contains the app name and other generic information.
 * The DMG builder(`<buildroot>/tools/darwin/packaging/osx/dmgmaker.pl`) needs to be modified to contain the same name in `version.txt`.
-* Icons TBD... Kodi did something dumb.
+* DMG icons and arrangement TBD... Kodi did something dumb.
