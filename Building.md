@@ -15,6 +15,9 @@
 * If you've already installed a newer version of Xcode or the command line tools you'll need to either replace Xcode.app in your /Applications folder or use xcode-switch to change your developer working directory.
 
 ## Branding Notes
+### Application Name
 * `<buildroot>/version.txt` Contains the app name and other generic information.
 * The DMG builder(`<buildroot>/tools/darwin/packaging/osx/dmgmaker.pl`) needs to be modified to contain the same name in `version.txt`.
+### Icons
+* Assets are located in `<buildroot>/tools/darwin/packaging/media/osx`.
 * DMG icons and arrangement TBD... Kodi did something dumb.
