@@ -7,6 +7,12 @@ the original Kodi build document for windows:  http://kodi.wiki/view/HOW-TO:Comp
 ### AFTER installing the prerequisites, but BEFORE you build
 Make sure that Python27 is not in your system PATH environment variable!
 
+Install the NSIS Firewall plugin v1.2: http://wiz0u.free.fr/prog/nsisFirewall/ <br>
+Unzip it to a temp dir, and from there: <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cp bin/nsisFirewall.dll /c/Program\ Files\ (x86)/NSIS/Plugins/x86-ansi/`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cp bin/nsisFirewallW.dll /c/Program\ Files\ (x86)/NSIS/Plugins/x86-unicode/nsisFirewall.dll`<br>
+Note the file name change in the second copy.
+
 It's a very good idea to have a wired connection for downloading all of the dependencies.
 
 All of the build commands are issued in PowerShell 
