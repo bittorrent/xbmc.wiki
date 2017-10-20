@@ -1,4 +1,35 @@
 # Windows
+## Build Notes
+
+These notes contains additions/corrections/hints, so read through them before diving in to
+the original Kodi build document for windows:  http://kodi.wiki/view/HOW-TO:Compile_Kodi_for_Windows
+
+### AFTER installing the prerequisites, but BEFORE you build
+Make sure that Python27 is not in your system PATH environment variable!
+
+It's a very good idea to have a wired connection for downloading all of the dependencies.
+
+All of the build commands are issued in PowerShell 
+
+### Build Hints
+1. Getting the dependencies<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd .\project\BuildDependencies`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\DownloadBuildDeps.bat`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\DownloadMingwBuildEnv.bat`<br>
+
+Look at stdout for Segmentation Fault - Core Dumped messages.<br>
+If you see them, start over :-/
+
+2. Building the dependencies<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Cd to the root xbmc dir` (e.g. C:/Users/jjoyce/git/xbmc)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\tools\buildsteps\win32\make-mingwlibs.bat`<br>
+
+3. Build the app<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cd project\Win32BuildSetup
+For a full build of the mingwlibs and everything...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\BuildSetup.bat`
+or, for an incremental build of the addons and other things...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\BuildSetup.bat noclean nomingwlibs`
 
 ***
 
