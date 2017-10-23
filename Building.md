@@ -50,7 +50,7 @@ or, for an incremental build of the addons and other things...<br>
 5. Remove the native Python install from your path. XBMC uses an internal build of Python.
 6. Follow the directions listed [here](https://github.com/xbmc/xbmc/blob/master/docs/README.osx.md). Compiling Kodi via the command line.
 
-* If you've already installed a newer version of Xcode or the command line tools you'll need to either replace Xcode.app in your /Applications folder or use xcode-switch to change your developer working directory.
+* If you've already installed a newer version of Xcode or the command line tools you'll need to either replace Xcode.app in your /Applications folder or use `xcode-select` to change your developer working directory.
 
 ## Branding Notes
 ### Application Name
