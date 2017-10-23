@@ -47,7 +47,8 @@ or, for an incremental build of the addons and other things...<br>
 4. Download [cmake 3.9.4](https://cmake.org/files/v3.9/cmake-3.9.4.tar.gz).<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. `mkdir -p /Users/Shared/xbmc-depends/tarballs`.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ii. `cp <downloadedtarball> /Users/Shared/xbmc-depends/tarballs`.
-5. Follow the directions listed [here](https://github.com/xbmc/xbmc/blob/master/docs/README.osx.md). Compiling Kodi via the command line.
+5. Remove the native Python install from your path. XBMC uses an internal build of Python.
+6. Follow the directions listed [here](https://github.com/xbmc/xbmc/blob/master/docs/README.osx.md). Compiling Kodi via the command line.
 
 * If you've already installed a newer version of Xcode or the command line tools you'll need to either replace Xcode.app in your /Applications folder or use xcode-switch to change your developer working directory.
 
