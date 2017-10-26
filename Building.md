@@ -52,6 +52,8 @@ or, for an incremental build of the addons and other things...<br>
 
 * If you've already installed a newer version of Xcode or the command line tools you'll need to either replace Xcode.app in your /Applications folder or use `xcode-select` to change your developer working directory.
 
+* This build does not like having anything in $PATH that has a space in it.
+
 ## Branding Notes
 ### Application Name
 * `<buildroot>/version.txt` Contains the app name and other generic information.
