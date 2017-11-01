@@ -13,6 +13,8 @@ Unzip it to a temp dir, and from there: <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cp bin/nsisFirewallW.dll /c/Program\ Files\ (x86)/NSIS/Plugins/x86-unicode/nsisFirewall.dll`<br>
 Note the file name change in the second copy.
 
+Both NSIS and NSIS/Scripts need to be added to your PATH.
+
 It's a very good idea to have a wired connection for downloading all of the dependencies.
 
 All of the build commands are issued in PowerShell 
