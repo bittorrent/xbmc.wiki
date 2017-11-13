@@ -39,6 +39,16 @@ For a full build of the mingwlibs and everything...<br>
 or, for an incremental build of the addons and other things...<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\BuildSetup.bat noclean nomingwlibs`
 
+## Including the BitTorrent.exe installer with the Play installer
+Lavasoft requires a single installer from us to install both play and bittorrent.
+1. Copy BitTorrent.exe installer to the root of the project
+2. Build
+
+When the resulting installer runs, it will:
+1. Install Play (which includes installing the BitTorrent.exe installer at the root of the installation)
+2. Install BitTorrent silently
+3. Remove BitTorrent.exe from the root of the installation
+
 ***
 
 # macOS Sierra (10.12.6)
