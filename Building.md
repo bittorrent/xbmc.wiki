@@ -39,15 +39,22 @@ For a full build of the mingwlibs and everything...<br>
 or, for an incremental build of the addons and other things...<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\BuildSetup.bat noclean nomingwlibs`
 
-## Including the BitTorrent.exe installer with the Play installer
-Lavasoft requires a single installer from us to install both play and bittorrent.
-1. Copy BitTorrent.exe installer to the root of the project
+## Including the BitTorrent.exe and Bonjour with the Play installer
+### Bonjour64.msi
+On windows, we need to install Bonjour to allow for client port discovery.
+1. Copy [Bonjour64.msi](https://s3.amazonaws.com/bt-play/media_server/0.0.1/win32/dependencies/Bonjour64.msi) to the root of the Project
+2. Build
+
+When the installer runs, Bonjour will be installed and launched.
+
+### BitTorrent.exe
+Lavasoft requires a single installer from us to install both Play and BiTtorrent.
+1. Copy [BitTorrent.exe installer](https://s3.amazonaws.com/bt-play/media_server/0.0.1/win32/dependencies/BitTorrent.txt) to the root of the project
 2. Build
 
 When the resulting installer runs, it will:
 1. Install Play (which includes installing the BitTorrent.exe installer at the root of the installation)
-2. Install BitTorrent silently
-3. Remove BitTorrent.exe from the root of the installation
+2. Install BitTorrent silently and launch it
 
 ***
 
