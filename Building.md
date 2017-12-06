@@ -1,3 +1,7 @@
+# All platforms:
+* `git submodule init addons/*bt*`
+* `git submodule update addons/*bt*`
+
 # Windows
 ## Build Notes
 
