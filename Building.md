@@ -66,6 +66,11 @@ When the resulting installer runs, it will:
 
 ***
 
+# Mac OS X
+
+## All Versions
+* Do NOT run the dependency build make command with more than one cpu core specified i.e. `-j 4`.
+
 # macOS Sierra (10.12.6)
 ## Build Notes
 1. Download and install Xcode 8.3.3 from [here](https://developer.apple.com/download/more/).
