@@ -3,6 +3,10 @@
 * `git submodule update addons/*bt*`
 
 # Windows
+
+## Antivirus / Windows Defender
+* Disable it
+
 ## Build Notes
 
 These notes contains additions/corrections/hints, so read through them before diving in to
