@@ -1,6 +1,6 @@
 # All platforms Initialize the Git Submodules
-* `git submodule init addons/*bt*`
-* `git submodule update addons/*bt*`
+* `git submodule init --recursive`
+* `git submodule update --recursive`
 
 # Windows
 
