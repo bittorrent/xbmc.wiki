@@ -76,6 +76,7 @@ When the resulting installer runs, it will:
 * Do NOT run the dependency build make command with more than one cpu core specified i.e. `-j 4`.
 * Install [brew](https://brew.sh/)
 * `brew install p7zip`
+* Release/Debug `./configure --host=x86_64-apple-darwin --enable-debug=<yes|no>`
 
 # macOS Sierra (10.12.6)
 ## Build Notes
