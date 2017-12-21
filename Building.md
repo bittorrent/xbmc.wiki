@@ -13,7 +13,13 @@ These notes contains additions/corrections/hints, so read through them before di
 the original Kodi build document for windows:  http://kodi.wiki/view/HOW-TO:Compile_Kodi_for_Windows
 
 ### AFTER installing the prerequisites, but BEFORE you build
-Make sure that Python27 is not in your system PATH environment variable!
+Make sure that Python27 is not in your system PATH environment variable! At different times it has
+caused me problems. It's possible that it is OK if it is in your PATH when it is the 32bit version of Python27.
+
+### Jenkins windows build slaves
+The signing stages of the Windows build require:
+* Python36 to be installed and in your PATH
+* curl to be installed and in your PATH
 
 ### NSIS Plugins ###
 * Both NSIS and NSIS/Plugins need to be added to your PATH.
