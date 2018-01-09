@@ -17,8 +17,12 @@ Make sure that Python27 is not in your system PATH environment variable! At diff
 caused me problems. It's possible that it is OK if it is in your PATH when it is the 32bit version of Python27.
 
 ### Jenkins windows build slaves
+* ssh keys for git
+  * The user who is logged in to the build slave when jenkins connects to it must have their ssh key created and uploaded to github as part of the jenkins-mobile user's credentials
+ 
 The signing stages of the Windows build require:
 * Python36 to be installed and in your PATH
+  * python 3.6 is installed in the user's local app data path. It is not installed for use by the whole system. This means that the user who is logged in when jenkins connects to the machine must have been the user that installed python 3.6
 * curl to be installed and in your PATH
 
 ### NSIS Plugins ###
