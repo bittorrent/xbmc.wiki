@@ -39,11 +39,13 @@ Note the file name change in the second copy.
 
 #### NSIS LogEx Plugin ####
 - Install per this: [NSIS LogEx Plugin Documentation and Download](http://nsis.sourceforge.net/LogEx_plug-in)
-It's a very good idea to have a wired connection for downloading all of the dependencies.
 
-All of the build commands are issued in PowerShell 
 
-### Build Hints
+### Build Hints ###
+- It's a very good idea to have a wired connection for downloading all of the dependencies.
+- All of the build commands are issued in PowerShell 
+
+### Building ###
 1. Getting the dependencies<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd .\project\BuildDependencies`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`.\DownloadBuildDeps.bat`<br>
